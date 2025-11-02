@@ -6,13 +6,22 @@ import { formatCurrency } from '@/lib/utils';
 import { Button } from '@/components/ui/button';
 import { useCart } from '@/hooks/use-cart';
 import { useToast } from '@/hooks/use-toast';
-import { Star, ShoppingCart } from 'lucide-react';
+import { Star, ShoppingCart, MessageSquarePlus } from 'lucide-react';
 import ProductGallery from '@/components/product-gallery';
 import { useAuth } from '@/hooks/use-auth';
 import { Textarea } from '@/components/ui/textarea';
 import { useFormStatus } from 'react-dom';
 import { addReview } from '@/app/actions/product';
 import { Label } from '@/components/ui/label';
+import {
+  Dialog,
+  DialogContent,
+  DialogHeader,
+  DialogTitle,
+  DialogTrigger,
+  DialogDescription,
+  DialogFooter,
+} from '@/components/ui/dialog';
 
 type ProductDetailClientProps = {
   product: Product;
@@ -35,6 +44,7 @@ export default function ProductDetailClient({ product, reviews: initialReviews }
   const [rating, setRating] = useState(0);
   const [hoverRating, setHoverRating] = useState(0);
   const [reviews, setReviews] = useState(initialReviews);
+  const [isReviewDialogOpen, setReviewDialogOpen] = useState(false);
 
   const addReviewWithProductId = addReview.bind(null, product.id);
   const [state, formAction] = useActionState(addReviewWithProductId, undefined);
@@ -47,10 +57,7 @@ export default function ProductDetailClient({ product, reviews: initialReviews }
       });
       setReviews(prev => [state.newReview!, ...prev]);
       setRating(0);
-      // Reset the form manually if it's not part of a <form> reset
-      const form = document.getElementById(`review-form-${product.id}`) as HTMLFormElement;
-      form?.reset();
-
+      setReviewDialogOpen(false);
     } else if (state?.error) {
       toast({
         variant: 'destructive',
@@ -58,7 +65,7 @@ export default function ProductDetailClient({ product, reviews: initialReviews }
         description: state.error,
       });
     }
-  }, [state, product.id]);
+  }, [state]);
 
   const handleAddToCart = () => {
     addToCart({
@@ -103,9 +110,62 @@ export default function ProductDetailClient({ product, reviews: initialReviews }
 
           <p className="text-foreground/80 leading-relaxed">{product.description}</p>
           
-          <Button size="lg" className="w-full md:w-auto" onClick={handleAddToCart}>
-            <ShoppingCart className="mr-2 h-5 w-5" /> Add to Cart
-          </Button>
+          <div className="flex flex-wrap gap-4 items-center">
+            <Button size="lg" className="w-full sm:w-auto" onClick={handleAddToCart}>
+                <ShoppingCart className="mr-2 h-5 w-5" /> Add to Cart
+            </Button>
+            {user && (
+                <Dialog open={isReviewDialogOpen} onOpenChange={setReviewDialogOpen}>
+                    <DialogTrigger asChild>
+                        <Button size="lg" variant="outline" className="w-full sm:w-auto">
+                            <MessageSquarePlus className="mr-2 h-5 w-5" /> Write a Review
+                        </Button>
+                    </DialogTrigger>
+                    <DialogContent className="sm:max-w-[425px]">
+                        <DialogHeader>
+                            <DialogTitle>Write a Review</DialogTitle>
+                            <DialogDescription>Share your thoughts on the {product.name}.</DialogDescription>
+                        </DialogHeader>
+                        <form id={`review-form-${product.id}`} action={formAction} className="space-y-4 pt-4">
+                            <div className="space-y-2">
+                                <Label>Rating</Label>
+                                <div className="flex items-center gap-1">
+                                    {[...Array(5)].map((_, index) => {
+                                        const starValue = index + 1;
+                                        return (
+                                            <button
+                                                key={starValue}
+                                                type="button"
+                                                onMouseEnter={() => setHoverRating(starValue)}
+                                                onMouseLeave={() => setHoverRating(0)}
+                                                onClick={() => setRating(starValue)}
+                                                className="focus:outline-none"
+                                            >
+                                                <Star
+                                                    className={`h-6 w-6 cursor-pointer transition-colors ${
+                                                        starValue <= (hoverRating || rating)
+                                                            ? 'text-primary fill-primary'
+                                                            : 'text-gray-300'
+                                                    }`}
+                                                />
+                                            </button>
+                                        );
+                                    })}
+                                </div>
+                                <input type="hidden" name="rating" value={rating} />
+                            </div>
+                            <div className="space-y-2">
+                                <Label htmlFor="reviewText">Review</Label>
+                                <Textarea id="reviewText" name="reviewText" placeholder="Share your thoughts about the product..." required />
+                            </div>
+                             <DialogFooter>
+                                <SubmitButton />
+                            </DialogFooter>
+                        </form>
+                    </DialogContent>
+                </Dialog>
+            )}
+          </div>
           
           <div className="border-t pt-6 space-y-8">
             <div>
@@ -135,46 +195,6 @@ export default function ProductDetailClient({ product, reviews: initialReviews }
                 )}
                 </div>
             </div>
-
-            {user && (
-              <div>
-                  <h3 className="text-xl font-bold font-headline mb-4">Write a Review</h3>
-                  <form id={`review-form-${product.id}`} action={formAction} className="space-y-4">
-                    <div className="space-y-2">
-                        <Label>Rating</Label>
-                        <div className="flex items-center gap-1">
-                            {[...Array(5)].map((_, index) => {
-                                const starValue = index + 1;
-                                return (
-                                    <button
-                                        key={starValue}
-                                        type="button"
-                                        onMouseEnter={() => setHoverRating(starValue)}
-                                        onMouseLeave={() => setHoverRating(0)}
-                                        onClick={() => setRating(starValue)}
-                                        className="focus:outline-none"
-                                    >
-                                        <Star
-                                            className={`h-6 w-6 cursor-pointer transition-colors ${
-                                                starValue <= (hoverRating || rating)
-                                                    ? 'text-primary fill-primary'
-                                                    : 'text-gray-300'
-                                            }`}
-                                        />
-                                    </button>
-                                );
-                            })}
-                        </div>
-                        <input type="hidden" name="rating" value={rating} />
-                    </div>
-                    <div className="space-y-2">
-                        <Label htmlFor="reviewText">Review</Label>
-                        <Textarea id="reviewText" name="reviewText" placeholder="Share your thoughts about the product..." required />
-                    </div>
-                    <SubmitButton />
-                  </form>
-              </div>
-            )}
           </div>
         </div>
       </div>
