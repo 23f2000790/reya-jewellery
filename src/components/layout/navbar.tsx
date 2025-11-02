@@ -1,7 +1,7 @@
 'use client';
 
 import Link from 'next/link';
-import { Menu, Search, ShoppingCart, User as UserIcon } from 'lucide-react';
+import { Menu } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 import CartIcon from '@/components/cart-icon';
@@ -15,7 +15,7 @@ import {
   DropdownMenuTrigger,
 } from '@/components/ui/dropdown-menu';
 import { logout } from '@/app/actions/auth';
-import { Avatar, AvatarFallback, AvatarImage } from '../ui/avatar';
+import { Avatar, AvatarFallback } from '../ui/avatar';
 import { useRouter } from 'next/navigation';
 
 const navLinks = [
@@ -28,13 +28,13 @@ const navLinks = [
 ];
 
 export default function Navbar() {
-  const { user, loading } = useAuth();
+  const { user, loading, refreshUser } = useAuth();
   const router = useRouter();
 
   const handleLogout = async () => {
     await logout();
+    await refreshUser();
     router.push('/');
-    router.refresh();
   };
 
   const UserButton = () => {
@@ -112,7 +112,7 @@ export default function Navbar() {
         </div>
 
         <div className="flex items-center gap-4">
-          <div className="hidden md:flex items-center gap-2">
+          <div className="flex items-center gap-2">
             <CartIcon />
             <UserButton />
           </div>
@@ -129,7 +129,23 @@ export default function Navbar() {
               <SheetContent side="right">
                 <div className="flex flex-col h-full">
                   <div className="p-4 border-b">
-                    <UserButton />
+                     <div className="flex items-center gap-4">
+                        {user ? (
+                           <>
+                           <Avatar>
+                              <AvatarFallback>{user.username.charAt(0).toUpperCase()}</AvatarFallback>
+                           </Avatar>
+                           <div>
+                              <p className="font-semibold">{user.username}</p>
+                              <button onClick={handleLogout} className="text-sm text-muted-foreground">Log out</button>
+                           </div>
+                           </>
+                        ) : (
+                           <Button asChild className="w-full">
+                              <Link href="/login">Login</Link>
+                           </Button>
+                        )}
+                     </div>
                   </div>
                   <nav className="flex flex-col gap-4 p-4">
                     {navLinks.map((link) => (
