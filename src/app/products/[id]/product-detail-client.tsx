@@ -22,6 +22,7 @@ import {
   DialogDescription,
   DialogFooter,
 } from '@/components/ui/dialog';
+import { Input } from '@/components/ui/input';
 
 type ProductDetailClientProps = {
   product: Product;
@@ -65,7 +66,7 @@ export default function ProductDetailClient({ product, reviews: initialReviews }
         description: state.error,
       });
     }
-  }, [state]);
+  }, [state, toast]);
 
   const handleAddToCart = () => {
     addToCart({
@@ -114,57 +115,59 @@ export default function ProductDetailClient({ product, reviews: initialReviews }
             <Button size="lg" className="w-full sm:w-auto" onClick={handleAddToCart}>
                 <ShoppingCart className="mr-2 h-5 w-5" /> Add to Cart
             </Button>
-            {user && (
-                <Dialog open={isReviewDialogOpen} onOpenChange={setReviewDialogOpen}>
-                    <DialogTrigger asChild>
-                        <Button size="lg" variant="outline" className="w-full sm:w-auto">
-                            <MessageSquarePlus className="mr-2 h-5 w-5" /> Write a Review
-                        </Button>
-                    </DialogTrigger>
-                    <DialogContent className="sm:max-w-[425px]">
-                        <DialogHeader>
-                            <DialogTitle>Write a Review</DialogTitle>
-                            <DialogDescription>Share your thoughts on the {product.name}.</DialogDescription>
-                        </DialogHeader>
-                        <form id={`review-form-${product.id}`} action={formAction} className="space-y-4 pt-4">
-                            <div className="space-y-2">
-                                <Label>Rating</Label>
-                                <div className="flex items-center gap-1">
-                                    {[...Array(5)].map((_, index) => {
-                                        const starValue = index + 1;
-                                        return (
-                                            <button
-                                                key={starValue}
-                                                type="button"
-                                                onMouseEnter={() => setHoverRating(starValue)}
-                                                onMouseLeave={() => setHoverRating(0)}
-                                                onClick={() => setRating(starValue)}
-                                                className="focus:outline-none"
-                                            >
-                                                <Star
-                                                    className={`h-6 w-6 cursor-pointer transition-colors ${
-                                                        starValue <= (hoverRating || rating)
-                                                            ? 'text-primary fill-primary'
-                                                            : 'text-gray-300'
-                                                    }`}
-                                                />
-                                            </button>
-                                        );
-                                    })}
-                                </div>
-                                <input type="hidden" name="rating" value={rating} />
+            <Dialog open={isReviewDialogOpen} onOpenChange={setReviewDialogOpen}>
+                <DialogTrigger asChild>
+                    <Button size="lg" variant="outline" className="w-full sm:w-auto">
+                        <MessageSquarePlus className="mr-2 h-5 w-5" /> Write a Review
+                    </Button>
+                </DialogTrigger>
+                <DialogContent className="sm:max-w-[425px]">
+                    <DialogHeader>
+                        <DialogTitle>Write a Review</DialogTitle>
+                        <DialogDescription>Share your thoughts on the {product.name}.</DialogDescription>
+                    </DialogHeader>
+                    <form id={`review-form-${product.id}`} action={formAction} className="space-y-4 pt-4">
+                        <div className="space-y-2">
+                          <Label htmlFor="author">Name</Label>
+                          <Input id="author" name="author" defaultValue={user?.username ?? ''} placeholder="Your name" required />
+                        </div>
+                        <div className="space-y-2">
+                            <Label>Rating</Label>
+                            <div className="flex items-center gap-1">
+                                {[...Array(5)].map((_, index) => {
+                                    const starValue = index + 1;
+                                    return (
+                                        <button
+                                            key={starValue}
+                                            type="button"
+                                            onMouseEnter={() => setHoverRating(starValue)}
+                                            onMouseLeave={() => setHoverRating(0)}
+                                            onClick={() => setRating(starValue)}
+                                            className="focus:outline-none"
+                                        >
+                                            <Star
+                                                className={`h-6 w-6 cursor-pointer transition-colors ${
+                                                    starValue <= (hoverRating || rating)
+                                                        ? 'text-primary fill-primary'
+                                                        : 'text-gray-300'
+                                                }`}
+                                            />
+                                        </button>
+                                    );
+                                })}
                             </div>
-                            <div className="space-y-2">
-                                <Label htmlFor="reviewText">Review</Label>
-                                <Textarea id="reviewText" name="reviewText" placeholder="Share your thoughts about the product..." required />
-                            </div>
-                             <DialogFooter>
-                                <SubmitButton />
-                            </DialogFooter>
-                        </form>
-                    </DialogContent>
-                </Dialog>
-            )}
+                            <input type="hidden" name="rating" value={rating} />
+                        </div>
+                        <div className="space-y-2">
+                            <Label htmlFor="reviewText">Review</Label>
+                            <Textarea id="reviewText" name="reviewText" placeholder="Share your thoughts about the product..." required />
+                        </div>
+                         <DialogFooter>
+                            <SubmitButton />
+                        </DialogFooter>
+                    </form>
+                </DialogContent>
+            </Dialog>
           </div>
           
           <div className="border-t pt-6 space-y-8">

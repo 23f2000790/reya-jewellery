@@ -41,6 +41,7 @@ export async function createProductAction(
 }
 
 const ReviewSchema = z.object({
+  author: z.string().min(1, 'Name is required'),
   rating: z.coerce.number().min(1, 'Rating is required').max(5),
   reviewText: z.string().min(1, 'Review text is required'),
 });
@@ -50,12 +51,8 @@ export async function addReview(
   prevState: { error?: string; success?: boolean, newReview?: Review } | undefined,
   formData: FormData
 ) {
-  const user = await getCurrentUser();
-  if (!user) {
-    return { error: 'You must be logged in to leave a review.' };
-  }
-
   const validatedFields = ReviewSchema.safeParse({
+    author: formData.get('author'),
     rating: formData.get('rating'),
     reviewText: formData.get('reviewText'),
   });
@@ -64,12 +61,12 @@ export async function addReview(
     return { error: 'Invalid review data.' };
   }
   
-  const { rating, reviewText } = validatedFields.data;
+  const { author, rating, reviewText } = validatedFields.data;
 
   try {
     const newReview = addReviewData({
       productId,
-      author: user.username,
+      author: author,
       rating,
       text: reviewText,
     });
