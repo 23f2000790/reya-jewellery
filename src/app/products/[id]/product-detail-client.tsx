@@ -1,0 +1,98 @@
+'use client';
+
+import type { Product, Review } from '@/lib/definitions';
+import { formatCurrency } from '@/lib/utils';
+import { Button } from '@/components/ui/button';
+import { useCart } from '@/hooks/use-cart';
+import { useToast } from '@/hooks/use-toast';
+import { Star, ShoppingCart } from 'lucide-react';
+import ProductGallery from '@/components/product-gallery';
+
+type ProductDetailClientProps = {
+  product: Product;
+  reviews: Review[];
+};
+
+export default function ProductDetailClient({ product, reviews }: ProductDetailClientProps) {
+  const { addToCart } = useCart();
+  const { toast } = useToast();
+
+  const handleAddToCart = () => {
+    addToCart({
+      id: product.id,
+      name: product.name,
+      price: product.price,
+      imageId: product.imageId,
+    });
+    toast({
+      title: 'Added to cart',
+      description: `${product.name} has been added to your cart.`,
+    });
+  };
+
+  const averageRating = reviews.length > 0
+    ? reviews.reduce((acc, review) => acc + review.rating, 0) / reviews.length
+    : 0;
+
+  return (
+    <div className="container mx-auto px-4 py-8">
+      <div className="grid md:grid-cols-2 gap-8 lg:gap-12">
+        <ProductGallery images={product.images} />
+        <div className="space-y-6">
+          <div>
+            <h1 className="text-3xl md:text-4xl font-bold font-headline">{product.name}</h1>
+            <p className="text-2xl mt-2 text-muted-foreground">{formatCurrency(product.price)}</p>
+          </div>
+
+          <div className="flex items-center gap-2">
+            <div className="flex items-center">
+              {[...Array(5)].map((_, i) => (
+                <Star
+                  key={i}
+                  className={`h-5 w-5 ${
+                    i < Math.floor(averageRating) ? 'text-primary fill-primary' : 'text-gray-300'
+                  }`}
+                />
+              ))}
+            </div>
+            <span className="text-muted-foreground text-sm">({reviews.length} reviews)</span>
+          </div>
+
+          <p className="text-foreground/80 leading-relaxed">{product.description}</p>
+          
+          <Button size="lg" className="w-full md:w-auto" onClick={handleAddToCart}>
+            <ShoppingCart className="mr-2 h-5 w-5" /> Add to Cart
+          </Button>
+          
+          <div className="border-t pt-6">
+            <h2 className="text-2xl font-bold font-headline mb-4">Customer Reviews</h2>
+            <div className="space-y-6">
+              {reviews.length > 0 ? (
+                reviews.map((review) => (
+                  <div key={review.id} className="border-b pb-4">
+                    <div className="flex items-center mb-1">
+                      <p className="font-semibold">{review.author}</p>
+                      <div className="flex items-center ml-4">
+                        {[...Array(5)].map((_, i) => (
+                          <Star
+                            key={i}
+                            className={`h-4 w-4 ${
+                              i < review.rating ? 'text-primary fill-primary' : 'text-gray-300'
+                            }`}
+                          />
+                        ))}
+                      </div>
+                    </div>
+                    <p className="text-muted-foreground">{review.text}</p>
+                  </div>
+                ))
+              ) : (
+                <p className="text-muted-foreground">No reviews yet. Be the first to write one!</p>
+              )}
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
