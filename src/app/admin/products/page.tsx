@@ -18,6 +18,7 @@ import {
     DropdownMenuLabel,
     DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
+import Link from "next/link";
 
 export default function AdminProductsPage() {
   const products = getProducts();
@@ -30,7 +31,9 @@ export default function AdminProductsPage() {
       </CardHeader>
       <CardContent>
         <div className="mb-4 text-right">
-            <Button>Add Product</Button>
+            <Button asChild>
+                <Link href="/admin/products/new">Add Product</Link>
+            </Button>
         </div>
         <Table>
           <TableHeader>
