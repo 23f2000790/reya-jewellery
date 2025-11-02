@@ -76,7 +76,17 @@ export const deleteProduct = (id: string) => {
 export const getCategories = () => categories;
 
 // Review Functions
-export const getReviewsByProductId = (productId: string) => reviews.filter(r => r.productId === productId);
+export const getReviewsByProductId = (productId: string) => reviews.filter(r => r.productId === productId).sort((a, b) => new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime());
+export const addReview = (reviewData: Omit<Review, 'id' | 'createdAt'>) => {
+    const newReview: Review = {
+        ...reviewData,
+        id: String(Date.now()),
+        createdAt: new Date().toISOString(),
+    };
+    reviews.unshift(newReview);
+    return newReview;
+};
+
 
 // User Functions
 export const getUsers = () => users;
