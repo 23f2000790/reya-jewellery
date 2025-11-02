@@ -12,7 +12,6 @@ import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/com
 import { useRouter } from 'next/navigation';
 import { useEffect } from 'react';
 import Image from 'next/image';
-import { PlaceHolderImages } from '@/lib/placeholder-images';
 
 function SubmitButton() {
   const { pending } = useFormStatus();
@@ -109,13 +108,12 @@ export default function CheckoutPage() {
           <h2 className="text-2xl font-semibold">Order Summary</h2>
           <div className="space-y-4 max-h-96 overflow-y-auto pr-4">
             {cartItems.map(item => {
-              const itemImage = PlaceHolderImages.find(img => img.id === item.imageId);
               return (
                 <div key={item.id} className="flex items-center gap-4">
                   <div className="relative h-16 w-16 rounded-md overflow-hidden bg-muted">
-                      {itemImage && (
+                      {item.imageUrl && (
                           <Image
-                              src={itemImage.imageUrl}
+                              src={item.imageUrl}
                               alt={item.name}
                               fill
                               className="object-cover"

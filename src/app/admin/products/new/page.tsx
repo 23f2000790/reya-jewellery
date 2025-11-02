@@ -12,8 +12,7 @@ import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/com
 import { useToast } from '@/hooks/use-toast';
 import { createProductAction } from '@/app/actions/product';
 import Link from 'next/link';
-import { getCategories, getProducts } from '@/lib/data';
-import { PlaceHolderImages } from '@/lib/placeholder-images';
+import { getCategories } from '@/lib/data';
 
 function SubmitButton() {
   const { pending } = useFormStatus();
@@ -82,17 +81,8 @@ export default function NewProductPage() {
             </div>
            </div>
             <div className="space-y-2">
-                <Label htmlFor="imageId">Image</Label>
-                 <Select name="imageId" required>
-                    <SelectTrigger id="imageId">
-                        <SelectValue placeholder="Select an image" />
-                    </SelectTrigger>
-                    <SelectContent>
-                        {PlaceHolderImages.map(image => (
-                            <SelectItem key={image.id} value={image.id}>{image.description}</SelectItem>
-                        ))}
-                    </SelectContent>
-                </Select>
+                <Label htmlFor="imageUrl">Image URL</Label>
+                <Input id="imageUrl" name="imageUrl" placeholder="https://..." required />
             </div>
           <div className="flex justify-end gap-2">
             <Button asChild variant="outline">

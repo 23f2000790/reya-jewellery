@@ -11,7 +11,7 @@ export type Product = {
   description: string;
   price: number;
   category: 'Rings' | 'Pendants' | 'Bracelets' | 'Earrings';
-  imageId: string;
+  imageUrl: string;
   images: PlaceHolderImage[];
 };
 
@@ -61,5 +61,5 @@ export type CartItem = {
   name: string;
   price: number;
   quantity: number;
-  imageId: string;
+  imageUrl: string;
 };

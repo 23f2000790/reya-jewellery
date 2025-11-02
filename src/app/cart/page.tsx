@@ -6,7 +6,6 @@ import { useCart } from '@/hooks/use-cart';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { formatCurrency } from '@/lib/utils';
-import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Minus, Plus, Trash2, ShoppingCart } from 'lucide-react';
 
 export default function CartPage() {
@@ -20,17 +19,15 @@ export default function CartPage() {
           <div className="md:col-span-2">
             <div className="space-y-4">
               {cartItems.map(item => {
-                const itemImage = PlaceHolderImages.find(img => img.id === item.imageId);
                 return (
                   <div key={item.id} className="flex items-center gap-4 p-4 border rounded-lg">
                     <div className="relative h-24 w-24 rounded-md overflow-hidden bg-muted">
-                        {itemImage && (
+                        {item.imageUrl && (
                             <Image
-                                src={itemImage.imageUrl}
+                                src={item.imageUrl}
                                 alt={item.name}
                                 fill
                                 className="object-cover"
-                                data-ai-hint={itemImage.imageHint}
                             />
                         )}
                     </div>

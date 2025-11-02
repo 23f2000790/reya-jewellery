@@ -9,7 +9,7 @@ type ProductCardProps = {
 };
 
 export default function ProductCard({ product }: ProductCardProps) {
-  const productImage = PlaceHolderImages.find((img) => img.id === product.imageId);
+  const productImage = PlaceHolderImages.find((img) => img.imageUrl === product.imageUrl) || { imageUrl: product.imageUrl, imageHint: product.name };
 
   return (
     <div className="group relative">

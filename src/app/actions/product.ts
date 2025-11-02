@@ -9,7 +9,7 @@ const ProductSchema = z.object({
   description: z.string().min(1, 'Description is required'),
   price: z.coerce.number().min(0, 'Price must be a positive number'),
   category: z.enum(['Rings', 'Pendants', 'Bracelets', 'Earrings']),
-  imageId: z.string().min(1, 'Image is required'),
+  imageUrl: z.string().url('Must be a valid image URL'),
 });
 
 export async function createProductAction(
@@ -21,11 +21,11 @@ export async function createProductAction(
     description: formData.get('description'),
     price: formData.get('price'),
     category: formData.get('category'),
-    imageId: formData.get('imageId'),
+    imageUrl: formData.get('imageUrl'),
   });
 
   if (!validatedFields.success) {
-    return { error: 'Invalid fields. ' + validatedFields.error.flatten().fieldErrors, success: false };
+    return { error: 'Invalid fields. ' + JSON.stringify(validatedFields.error.flatten().fieldErrors), success: false };
   }
 
   try {

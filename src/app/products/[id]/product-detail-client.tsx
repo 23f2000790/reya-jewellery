@@ -22,7 +22,7 @@ export default function ProductDetailClient({ product, reviews }: ProductDetailC
       id: product.id,
       name: product.name,
       price: product.price,
-      imageId: product.imageId,
+      imageUrl: product.imageUrl,
     });
     toast({
       title: 'Added to cart',
