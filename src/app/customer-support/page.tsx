@@ -1,7 +1,7 @@
 'use client';
 
-import { useFormState, useFormStatus } from 'react-dom';
-import { useEffect } from 'react';
+import { useActionState, useEffect } from 'react';
+import { useFormStatus } from 'react-dom';
 import {
   Accordion,
   AccordionContent,
@@ -45,7 +45,7 @@ function SubmitButton() {
 }
 
 export default function CustomerSupportPage() {
-  const [state, formAction] = useFormState(submitSupportRequest, undefined);
+  const [state, formAction] = useActionState(submitSupportRequest, undefined);
   const { toast } = useToast();
 
   useEffect(() => {
