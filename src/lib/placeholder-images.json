@@ -31,10 +31,34 @@
       "imageHint": "gold ring"
     },
     {
-      "id": "ring2",
-      "description": "A simple silver ring.",
-      "imageUrl": "https://images.unsplash.com/photo-1749635705571-a262d6c6134c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzaWx2ZXIlMjByaW5nfGVufDB8fHx8MTc2MTk5MTczM3ww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "silver ring"
+      "id": "reya_stack_main",
+      "description": "Main image for Reya Essential Stack Set.",
+      "imageUrl": "https://res.cloudinary.com/dwuuyi0ta/image/upload/v1762269862/3rd_imnage_ring_outer_mlwhlk.jpg",
+      "imageHint": "silver ring set"
+    },
+    {
+      "id": "reya_stack_2",
+      "description": "Second image for Reya Essential Stack Set.",
+      "imageUrl": "https://res.cloudinary.com/dwuuyi0ta/image/upload/v1762270630/WhatsApp_Image_2025-11-04_at_21.05.30_f9012383_rmk7qf.jpg",
+      "imageHint": "silver ring set"
+    },
+    {
+      "id": "reya_stack_3",
+      "description": "Third image for Reya Essential Stack Set.",
+      "imageUrl": "https://res.cloudinary.com/dwuuyi0ta/image/upload/v1762270630/WhatsApp_Image_2025-11-04_at_21.05.31_4ad30a09_ejxtjx.jpg",
+      "imageHint": "silver ring set"
+    },
+    {
+      "id": "reya_stack_4",
+      "description": "Fourth image for Reya Essential Stack Set.",
+      "imageUrl": "https://res.cloudinary.com/dwuuyi0ta/image/upload/v1762270631/WhatsApp_Image_2025-11-04_at_21.05.31_ea64af61_aapd4z.jpg",
+      "imageHint": "silver ring set"
+    },
+    {
+      "id": "reya_stack_5",
+      "description": "Fifth image for Reya Essential Stack Set.",
+      "imageUrl": "https://res.cloudinary.com/dwuuyi0ta/image/upload/v1762270631/WhatsApp_Image_2025-11-04_at_21.05.31_e2c7e047_artcqh.jpg",
+      "imageHint": "silver ring set"
     },
     {
       "id": "ring3",
@@ -93,7 +117,7 @@
     {
       "id": "bracelet4",
       "description": "A simple silver chain bracelet.",
-      "imageUrl": "https://images.unsplash.com/photo-1744472457504-f99a96ecbd3e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjaGFpbiUyMGJyYWNlbGV0fGVufDB8fHx8MTc2MjA3Nzc5N3ww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1744472457504-f99a96ecbd3e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxqZXdlbGxlcnklMjBicmFjZWxldHN8ZW58MHx8fHwxNzYyMDc5ODgwfDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "chain bracelet"
     },
     {
