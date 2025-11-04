@@ -6,6 +6,7 @@ import Navbar from '@/components/layout/navbar';
 import Footer from '@/components/layout/footer';
 import { CartProvider } from '@/context/cart-context';
 import { AuthProvider } from '@/context/auth-context';
+import GoogleAnalytics from '@/components/google-analytics';
 
 const poppins = Poppins({
   subsets: ['latin'],
@@ -26,6 +27,9 @@ export default function RootLayout({
   return (
     <html lang="en" className="light">
       <body className={`${poppins.variable} font-body antialiased`}>
+        {process.env.NEXT_PUBLIC_GA_ID && (
+          <GoogleAnalytics gaId={process.env.NEXT_PUBLIC_GA_ID} />
+        )}
         <AuthProvider>
           <CartProvider>
             <div className="min-h-screen flex flex-col">
