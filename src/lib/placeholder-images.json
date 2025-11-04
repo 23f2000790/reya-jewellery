@@ -91,9 +91,21 @@
       "imageHint": "gold bracelet"
     },
     {
-      "id": "bracelet6",
+      "id": "bracelet_dm_child",
       "description": "Sub image for diamond gold bracelet.",
       "imageUrl": "https://res.cloudinary.com/dnzudjm0y/image/upload/v1762266738/photo_2025-11-04_19-22-03_2_pp3rnp.jpg",
+      "imageHint": "gold bracelet"
+    },
+    {
+      "id": "bracelet_gold_slim_main",
+      "description": "Main image for Gold Slim Bracelet.",
+      "imageUrl": "https://res.cloudinary.com/dnzudjm0y/image/upload/v1762265701/photo_2025-11-04_19-44-01_zcf8fx.jpg",
+      "imageHint": "gold bracelet"
+    },
+    {
+      "id": "bracelet_gold_slim_child",
+      "description": "Sub image for Gold Slim Bracelet.",
+      "imageUrl": "https://res.cloudinary.com/dnzudjm0y/image/upload/v1762267478/photo_2025-11-04_20-14-18_gkbuek.jpg",
       "imageHint": "gold bracelet"
     },
     {
