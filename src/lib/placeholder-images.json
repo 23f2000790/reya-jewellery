@@ -61,6 +61,30 @@
       "imageHint": "silver ring set"
     },
     {
+      "id": "celeste_trio_main",
+      "description": "The main image for the Celeste Trio Set.",
+      "imageUrl": "https://res.cloudinary.com/dwuuyi0ta/image/upload/v1762269862/2nd_image_ring_out_xcc6lw.jpg",
+      "imageHint": "silver ring set"
+    },
+    {
+      "id": "celeste_trio_2",
+      "description": "Second image for Celeste Trio Set.",
+      "imageUrl": "https://res.cloudinary.com/dwuuyi0ta/image/upload/v1762271319/WhatsApp_Image_2025-11-04_at_21.09.37_9be59819_jmizss.jpg",
+      "imageHint": "silver ring set"
+    },
+    {
+      "id": "celeste_trio_3",
+      "description": "Third image for Celeste Trio Set.",
+      "imageUrl": "https://res.cloudinary.com/dwuuyi0ta/image/upload/v1762271320/WhatsApp_Image_2025-11-04_at_21.09.37_7839c2d5_lcgz3a.jpg",
+      "imageHint": "silver ring set"
+    },
+    {
+      "id": "celeste_trio_4",
+      "description": "Fourth image for Celeste Trio Set.",
+      "imageUrl": "https://res.cloudinary.com/dwuuyi0ta/image/upload/v1762271319/WhatsApp_Image_2025-11-04_at_21.09.36_38d25135_vkgkpk.jpg",
+      "imageHint": "silver ring set"
+    },
+    {
       "id": "ring3",
       "description": "An elegant ring with a small stone.",
       "imageUrl": "https://images.unsplash.com/photo-1529519195486-16945f0fb37f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxkaWFtb25kJTIwcmluZ3xlbnwwfHx8fDE3NjIwMTgzNjh8MA&ixlib-rb-4.1.0&q=80&w=1080",
