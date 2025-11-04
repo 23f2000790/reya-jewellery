@@ -16,7 +16,7 @@ export default function Home() {
       {/* Hero Banner Section */}
       <section className="w-full">
         {heroImage && (
-          <div className="relative w-full aspect-[2.5/1] md:aspect-[3/1]">
+          <div className="relative w-full aspect-[2/1] md:aspect-[3/1]">
             <Image
               src={heroImage.imageUrl}
               alt={heroImage.description}
