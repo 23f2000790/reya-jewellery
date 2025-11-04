@@ -39,6 +39,12 @@ const nextConfig: NextConfig = {
         hostname: 'res.cloudinary.com',
         port: '',
         pathname: '/**',
+      },
+      {
+        protocol: 'https',
+        hostname: 'dwuuyi0ta.cloudinary.com',
+        port: '',
+        pathname: '/**',
       }
     ],
   },

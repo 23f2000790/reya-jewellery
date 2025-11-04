@@ -15,7 +15,7 @@
     {
       "id": "ring2",
       "description": "A simple silver ring.",
-      "imageUrl": "https://images.unsplash.com/photo-1749635705571-a262d6c6134c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzaWx2ZXIlMjByaW5nfGVufDB8fHx8MTc2MTk5MTczM3ww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1749635705571-a262d6c6134c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzaWx2ZXIlMjByaW5nfGVufDB8fHx8MTc2MTk5MTczM3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "silver ring"
     },
     {
@@ -106,6 +106,18 @@
       "id": "bracelet_gold_slim_child",
       "description": "Sub image for Gold Slim Bracelet.",
       "imageUrl": "https://res.cloudinary.com/dnzudjm0y/image/upload/v1762267478/photo_2025-11-04_20-14-18_gkbuek.jpg",
+      "imageHint": "gold bracelet"
+    },
+    {
+      "id": "helios_main",
+      "description": "Main image for Helios Gold Bracelet.",
+      "imageUrl": "https://res.cloudinary.com/dwuuyi0ta/image/upload/v1762268693/1st_braclet_otgnuu.png",
+      "imageHint": "gold bracelet"
+    },
+    {
+      "id": "helios_child_1",
+      "description": "Sub image 1 for Helios Gold Bracelet.",
+      "imageUrl": "https://res.cloudinary.com/dwuuyi0ta/image/upload/v1762268694/Gemini_Generated_Image_mf8uv7mf8uv7mf8u_1_xlulvw.png",
       "imageHint": "gold bracelet"
     },
     {
