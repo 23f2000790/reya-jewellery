@@ -15,7 +15,7 @@
     {
       "id": "ring2",
       "description": "A simple silver ring.",
-      "imageUrl": "https://images.unsplash.com/photo-1749635705571-a262d6c6134c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzaWx2ZXIlMjByaW5nfGVufDB8fHx8MTc2MTk5MTczM3ww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1749635705571-a262d6c6134c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzaWx2ZXIlMjByaW5nfGVufDB8fHx8MTc2MTk5MTczM3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "silver ring"
     },
     {
@@ -81,7 +81,7 @@
     {
       "id": "bracelet5",
       "description": "A gold chain bracelet in a gift box.",
-      "imageUrl": "https://res.cloudinary.com/dnzudjm0y/image/upload/v1722268481/gold-bracelet_a7zypz.jpg",
+      "imageUrl": "https://res.cloudinary.com/dnzudjm0y/image/upload/v1762265947/photo_2025-11-04_19-48-08_t7ypzn.jpg",
       "imageHint": "gold bracelet"
     },
     {
