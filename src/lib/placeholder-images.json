@@ -1,6 +1,12 @@
 {
   "placeholderImages": [
     {
+      "id": "promo_banner_1",
+      "description": "Black Friday 2025 promotion banner with jewellery.",
+      "imageUrl": "https://storage.googleapis.com/project-spark-31215.appspot.com/vision_control/vision_control_1722190300957_1.jpeg",
+      "imageHint": "jewellery promotion"
+    },
+    {
       "id": "ring1",
       "description": "A minimalist gold ring.",
       "imageUrl": "https://images.unsplash.com/photo-1628926379890-ad25d3b6a566?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxqZXdlbGxlcnklMjByaW5nfGVufDB8fHx8MTc2MjA3OTg4MHww&ixlib=rb-4.1.0&q=80&w=1080",
