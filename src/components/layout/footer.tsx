@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { Instagram } from 'lucide-react';
+import { Instagram, Facebook } from 'lucide-react';
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -33,17 +33,28 @@ export default function Footer() {
               <li><Link href="/terms-of-service" className="hover:text-foreground">Terms of Service</Link></li>
             </ul>
           </div>
-          <div className="space-y-2">
+          <div className="space-y-4">
             <h4 className="font-semibold text-foreground">Follow Us</h4>
-            <a
-              href="https://www.instagram.com/reya.jewellery_?igsh=MXBiOXB6eGswaDluYQ=="
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex items-center gap-2 hover:text-foreground"
-            >
-              <Instagram size={20} />
-              <span>Instagram</span>
-            </a>
+            <div className="space-y-2">
+              <a
+                href="https://www.instagram.com/reya.jewellery_?igsh=MXBiOXB6eGswaDluYQ=="
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-2 hover:text-foreground"
+              >
+                <Instagram size={20} />
+                <span>Instagram</span>
+              </a>
+              <a
+                href="https://www.facebook.com/profile.php?id=61582058731291"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-2 hover:text-foreground"
+              >
+                <Facebook size={20} />
+                <span>Facebook</span>
+              </a>
+            </div>
           </div>
         </div>
         <div className="mt-8 border-t border-border pt-4 text-center text-sm">
