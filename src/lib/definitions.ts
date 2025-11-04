@@ -10,14 +10,14 @@ export type Product = {
   name: string;
   description: string;
   price: number;
-  category: 'Rings' | 'Pendants' | 'Bracelets' | 'Earrings';
+  category: 'Rings' | 'Necklaces' | 'Bracelets' | 'Earrings';
   imageUrl: string;
   images: PlaceHolderImage[];
 };
 
 export type Category = {
     id: string;
-    name: 'Rings' | 'Pendants' | 'Bracelets' | 'Earrings';
+    name: 'Rings' | 'Necklaces' | 'Bracelets' | 'Earrings';
     imageId: string;
 }
 

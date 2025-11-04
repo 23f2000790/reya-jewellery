@@ -19,7 +19,7 @@ export default function Footer() {
             <h4 className="font-semibold text-foreground">Shop</h4>
             <ul className="space-y-1">
               <li><Link href="/rings" className="hover:text-foreground">Rings</Link></li>
-              <li><Link href="/pendants" className="hover:text-foreground">Pendants</Link></li>
+              <li><Link href="/necklaces" className="hover:text-foreground">Necklaces</Link></li>
               <li><Link href="/bracelets" className="hover:text-foreground">Bracelets</Link></li>
               <li><Link href="/earrings" className="hover:text-foreground">Earrings</Link></li>
             </ul>

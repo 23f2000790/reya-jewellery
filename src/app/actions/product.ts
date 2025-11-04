@@ -10,7 +10,7 @@ const ProductSchema = z.object({
   name: z.string().min(1, 'Name is required'),
   description: z.string().min(1, 'Description is required'),
   price: z.coerce.number().min(0, 'Price must be a positive number'),
-  category: z.enum(['Rings', 'Pendants', 'Bracelets', 'Earrings']),
+  category: z.enum(['Rings', 'Necklaces', 'Bracelets', 'Earrings']),
   imageUrl: z.string().url('Must be a valid image URL'),
 });
 
