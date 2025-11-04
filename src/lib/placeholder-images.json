@@ -85,6 +85,12 @@
       "imageHint": "gold bracelet"
     },
     {
+      "id": "bracelet6",
+      "description": "Sub image for diamond gold bracelet.",
+      "imageUrl": "https://res.cloudinary.com/dnzudjm0y/image/upload/v1762266738/photo_2025-11-04_19-22-03_2_pp3rnp.jpg",
+      "imageHint": "gold bracelet"
+    },
+    {
       "id": "earring1",
       "description": "A pair of small gold hoop earrings.",
       "imageUrl": "https://images.unsplash.com/photo-1608779130178-9c2632a1837f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxnb2xkJTIwaG9vcHN8ZW58MHx8fHwxNzYyMDI0MDE2fDA&ixlib-rb-4.1.0&q=80&w=1080",
