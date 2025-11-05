@@ -85,22 +85,22 @@
       "imageHint": "silver ring set"
     },
     {
-      "id": "dewdrop_main",
-      "description": "Main image for Dewdrop Silver Studs",
-      "imageUrl": "https://res.cloudinary.com/dwuuyi0ta/image/upload/v1762320842/cover_buz6cn.png",
-      "imageHint": "silver studs"
+      "id": "classic_trio_main",
+      "description": "Main image for Classic Trio Earrings",
+      "imageUrl": "https://res.cloudinary.com/dwuuyi0ta/image/upload/v1762322036/cover_w8abvt.jpg",
+      "imageHint": "earring set"
     },
     {
-      "id": "dewdrop_2",
-      "description": "Second image for Dewdrop Silver Studs",
-      "imageUrl": "https://res.cloudinary.com/dwuuyi0ta/image/upload/v1762320829/2nd_ub0nb1.jpg",
-      "imageHint": "silver studs"
+      "id": "classic_trio_2",
+      "description": "Second image for Classic Trio Earrings",
+      "imageUrl": "https://res.cloudinary.com/dwuuyi0ta/image/upload/v1762322035/2nd_wikcpe.jpg",
+      "imageHint": "earring set"
     },
     {
-      "id": "dewdrop_3",
-      "description": "Third image for Dewdrop Silver Studs",
-      "imageUrl": "https://res.cloudinary.com/dwuuyi0ta/image/upload/v1762320829/3rd_rckkqz.jpg",
-      "imageHint": "silver studs"
+      "id": "classic_trio_3",
+      "description": "Third image for Classic Trio Earrings",
+      "imageUrl": "https://res.cloudinary.com/dwuuyi0ta/image/upload/v1762322030/3rd_jiijwq.jpg",
+      "imageHint": "earring set"
     },
     {
       "id": "ring3",
