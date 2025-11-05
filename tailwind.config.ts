@@ -12,6 +12,7 @@ export default {
       fontFamily: {
         body: ['var(--font-poppins)', 'sans-serif'],
         headline: ['var(--font-poppins)', 'sans-serif'],
+        serif: ['var(--font-playfair)', 'serif'],
         code: ['monospace'],
       },
       colors: {
