@@ -23,16 +23,18 @@ export default function AboutPage() {
                          <h1 className="text-4xl md:text-5xl font-bold font-headline text-foreground">
                             About Reya Jewellery
                         </h1>
-                        <h2 className="text-2xl font-serif italic text-primary">The Moment</h2>
                         <div className="prose lg:prose-lg text-muted-foreground">
                             <p>
-                                There is a moment when jewellery becomes more than an accessory—when it feels like confidence resting softly on your skin.
+                                Reya was born from a simple belief: elegance lives in the quiet details.
+                                In a world that often celebrates the extravagant, we create jewellery that speaks softly—minimal, refined, and deeply personal.
                             </p>
                             <p>
-                                At Reya, we design pieces that honour that moment. Minimal, warm, quietly radiant—made to live with you, not on you.
+                                Every piece is designed to feel like second nature, crafted with intention and made to move with you through every chapter of your life.
+                                From delicate chains to timeless everyday essentials, our jewellery is meant to be worn, lived in, and remembered.
                             </p>
                             <p>
-                                A touch of elegance for your every day, and a gift that speaks without needing words.
+                                At Reya, minimal is not a trend.
+                                It is a language—one that expresses grace, presence, and the beauty of being effortlessly yourself.
                             </p>
                         </div>
                     </div>
