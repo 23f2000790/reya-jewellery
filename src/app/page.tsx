@@ -108,7 +108,7 @@ export default function Home() {
                     src={modelImage.imageUrl}
                     alt={modelImage.description}
                     fill
-                    className="object-cover object-center"
+                    className="object-contain object-center"
                     data-ai-hint={modelImage.imageHint}
                 />
             </div>
@@ -119,4 +119,5 @@ export default function Home() {
   );
 }
 
+    
     
