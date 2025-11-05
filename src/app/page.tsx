@@ -102,22 +102,35 @@ export default function Home() {
 
       {/* Model Promo Section */}
       {modelImage && (
-        <section className="w-full bg-secondary py-8">
-            <div className="relative w-full aspect-[4/5] md:aspect-[2/3] lg:aspect-[3/4] max-h-[90vh]">
-                <Image
-                    src={modelImage.imageUrl}
-                    alt={modelImage.description}
-                    fill
-                    className="object-contain object-center"
-                    data-ai-hint={modelImage.imageHint}
-                />
-            </div>
+        <section className="container mx-auto px-4 py-16">
+          <div className="grid md:grid-cols-2 gap-8 md:gap-12 items-center">
+              <div className="relative aspect-[4/5] w-full rounded-lg overflow-hidden">
+                  <Image
+                      src={modelImage.imageUrl}
+                      alt={modelImage.description}
+                      fill
+                      className="object-cover"
+                      data-ai-hint={modelImage.imageHint}
+                  />
+              </div>
+              <div className="space-y-6">
+                   <h2 className="text-3xl font-serif italic text-primary">The Moment</h2>
+                   <div className="prose lg:prose-lg text-muted-foreground">
+                       <p>
+                           There is a moment when jewellery becomes more than an accessory—when it feels like confidence resting softly on your skin.
+                       </p>
+                       <p>
+                           At Reya, we design pieces that honour that moment. Minimal, warm, quietly radiant—made to live with you, not on you.
+                       </p>
+                       <p>
+                           A touch of elegance for your every day, and a gift that speaks without needing words.
+                       </p>
+                   </div>
+              </div>
+          </div>
         </section>
       )}
 
     </div>
   );
 }
-
-    
-    
