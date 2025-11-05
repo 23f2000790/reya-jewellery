@@ -16,18 +16,18 @@ export default function Home() {
     <div className="space-y-16 pb-16">
       {/* Hero Banner Section */}
       <section className="w-full">
-        {heroImage && (
-          <div className="relative w-full aspect-[2/1] md:aspect-[3/1]">
-            <Image
-              src={heroImage.imageUrl}
-              alt={heroImage.description}
-              fill
-              className="object-cover"
-              data-ai-hint={heroImage.imageHint}
-              priority
-            />
-          </div>
-        )}
+        <div className="relative w-full aspect-[2/1] md:aspect-[3/1] overflow-hidden">
+          <video
+            src="https://res.cloudinary.com/dwuuyi0ta/video/upload/v1762351348/Untitled_video_-_Made_with_Clipchamp_cd9pcl.mp4"
+            autoPlay
+            loop
+            muted
+            playsInline
+            className="absolute top-0 left-0 w-full h-full object-cover"
+          >
+            Your browser does not support the video tag.
+          </video>
+        </div>
       </section>
       
       {/* A Note For You Section */}
@@ -62,18 +62,19 @@ export default function Home() {
       </section>
 
       {/* The Moment Section */}
-      {modelImage && (
-        <section className="bg-secondary">
+        <section className="bg-accent">
           <div className="container mx-auto px-4 py-16">
             <div className="grid md:grid-cols-2 gap-8 md:gap-12 items-center">
                 <div className="relative aspect-[4/5] w-full max-w-sm mx-auto rounded-lg overflow-hidden">
-                    <Image
-                        src={modelImage.imageUrl}
-                        alt={modelImage.description}
-                        fill
-                        className="object-cover"
-                        data-ai-hint={modelImage.imageHint}
-                    />
+                    {modelImage && (
+                        <Image
+                            src={modelImage.imageUrl}
+                            alt={modelImage.description}
+                            fill
+                            className="object-cover"
+                            data-ai-hint={modelImage.imageHint}
+                        />
+                    )}
                 </div>
                 <div className="space-y-6">
                      <h2 className="text-3xl font-serif italic text-primary">The Moment</h2>
@@ -92,7 +93,6 @@ export default function Home() {
             </div>
           </div>
         </section>
-      )}
 
       {/* Shop by Category Section */}
       <section className="py-16">
