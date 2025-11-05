@@ -27,9 +27,9 @@ export default function Home() {
             Your browser does not support the video tag.
           </video>
           <div className="absolute inset-0 bg-black/40 flex flex-col items-center justify-center text-center text-white p-4">
-            <h2 className="text-3xl md:text-5xl font-headline italic mb-4">
+            <h1 className="text-3xl md:text-5xl font-headline italic mb-4">
               Timeless! Just Like you..
-            </h2>
+            </h1>
             <Button asChild size="lg">
               <Link href="/products">Shop Now</Link>
             </Button>
@@ -45,26 +45,9 @@ export default function Home() {
                 <div className="prose prose-lg dark:prose-invert mx-auto text-muted-foreground space-y-6">
                     <p>Welcome to Reya, where we celebrate the quiet beauty of minimal jewellery—pieces that don’t shout for attention, but gently become a part of you. Each creation is thoughtfully designed and crafted with care, reflecting simplicity, elegance, and the essence of your unique style.</p>
                     <p>Whether you’re searching for an everyday essential, a meaningful gift, or a delicate piece to elevate your personal story, we are here to bring your vision to life. With timeless designs and non-tarnish craftsmanship, our jewellery is meant to be lived in, loved in, and remembered in.</p>
-                    <p className="font-serif italic text-xl mt-8 text-foreground">-REYA JEWELLERS</p>
+                    <p className="italic text-xl mt-8 text-foreground">-REYA JEWELLERY</p>
                 </div>
             </div>
-        </div>
-      </section>
-
-      {/* Featured Products Section */}
-      <section className="container mx-auto px-4">
-        <h2 className="font-headline text-3xl font-bold text-center mb-8">
-          Featured Products
-        </h2>
-        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 md:gap-8">
-          {featuredProducts.map((product) => (
-            <ProductCard key={product.id} product={product} />
-          ))}
-        </div>
-        <div className="text-center mt-8">
-          <Button asChild variant="outline">
-            <Link href="/products">View All Products</Link>
-          </Button>
         </div>
       </section>
 
@@ -139,6 +122,23 @@ export default function Home() {
               );
             })}
           </div>
+        </div>
+      </section>
+      
+      {/* Featured Products Section */}
+      <section className="container mx-auto px-4">
+        <h2 className="font-headline text-3xl font-bold text-center mb-8">
+          Featured Products
+        </h2>
+        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 md:gap-8">
+          {featuredProducts.map((product) => (
+            <ProductCard key={product.id} product={product} />
+          ))}
+        </div>
+        <div className="text-center mt-8">
+          <Button asChild variant="outline">
+            <Link href="/products">View All Products</Link>
+          </Button>
         </div>
       </section>
 
