@@ -2,45 +2,33 @@ import Image from 'next/image';
 
 const teamMembers = [
     {
-        name: 'Rhea Kapoor',
-        role: 'Founder & CEO',
-        bio: 'Rhea founded Reya with a passion for creating minimalist jewellery that tells a story. Her vision drives the brand\'s aesthetic, focusing on timeless elegance and quality craftsmanship.',
-        imageUrl: 'https://res.cloudinary.com/dwuuyi0ta/image/upload/v1762346945/WhatsApp_Image_2025-11-05_at_16.46.17_3d787afa_ekcrix.jpg',
-        imageHint: 'professional headshot'
-    },
-    {
-        name: 'Aarav Singh',
-        role: 'Head of Operations',
-        bio: 'Aarav ensures that every piece of Reya jewellery reaches you perfectly. He oversees everything from production to customer experience, making sure our operations run smoothly.',
+        name: 'Kratika Bansal',
         imageUrl: 'https://res.cloudinary.com/dwuuyi0ta/image/upload/v1762352160/WhatsApp_Image_2025-11-05_at_18.00.48_c1ea013f_-_Copy_whyzdk.jpg',
         imageHint: 'professional headshot'
     },
     {
-        name: 'Priya Sharma',
-        role: 'Marketing Lead',
-        bio: 'Priya shares the Reya story with the world. With a creative eye and a strategic mind, she connects our brand with those who appreciate quiet luxury and timeless design.',
-        imageUrl: 'https://res.cloudinary.com/dwuuyi0ta/image/upload/v1762352159/IMG-20251105-WA0049_-_Copy_ubhuqc.jpg',
+        name: 'Anushka Sainani',
+        imageUrl: 'https://res.cloudinary.com/dwuuyi0ta/image/upload/v1762352159/IMG-20251105-WA0053_-_Copy_f1k5rl.jpg',
         imageHint: 'professional headshot'
     },
     {
-        name: 'Kavya Reddy',
-        role: 'Lead Designer',
-        bio: 'Kavya is the creative force behind our designs, blending modern aesthetics with timeless appeal to craft pieces that are both unique and wearable.',
-        imageUrl: 'https://res.cloudinary.com/dwuuyi0ta/image/upload/v1762352159/IMG-20251105-WA0054_-_Copy_et6vgt.jpg',
-        imageHint: 'professional headshot'
-    },
-    {
-        name: 'Vikram Chauhan',
-        role: 'Customer Relations Manager',
-        bio: 'Vikram is dedicated to ensuring every customer has a wonderful experience. He leads our support team with a focus on helpfulness and care.',
+        name: 'Lucky Sawal',
         imageUrl: 'https://res.cloudinary.com/dwuuyi0ta/image/upload/v1762352159/IMG-20251105-WA0055_hrydev.jpg',
         imageHint: 'professional headshot'
     },
     {
-        name: 'Anjali Mehta',
-        role: 'Social Media Manager',
-        bio: 'Anjali brings the world of Reya to life on social media, creating a vibrant community and sharing the stories behind our collections.',
-        imageUrl: 'https://res.cloudinary.com/dwuuyi0ta/image/upload/v1762352159/IMG-20251105-WA0053_-_Copy_f1k5rl.jpg',
+        name: 'Vishesh Agarwal',
+        imageUrl: 'https://res.cloudinary.com/dwuuyi0ta/image/upload/v1762346945/WhatsApp_Image_2025-11-05_at_16.46.17_3d787afa_ekcrix.jpg',
+        imageHint: 'professional headshot'
+    },
+    {
+        name: 'Ishan Khandelwal',
+        imageUrl: 'https://res.cloudinary.com/dwuuyi0ta/image/upload/v1762352159/IMG-20251105-WA0049_-_Copy_ubhuqc.jpg',
+        imageHint: 'professional headshot'
+    },
+    {
+        name: 'Sarvagya Gupta',
+        imageUrl: 'https://res.cloudinary.com/dwuuyi0ta/image/upload/v1762352159/IMG-20251105-WA0054_-_Copy_et6vgt.jpg',
         imageHint: 'professional headshot'
     }
 ];
@@ -69,8 +57,6 @@ export default function OurTeamPage() {
                             </div>
                             <div>
                                 <h3 className="text-xl font-bold font-headline text-foreground">{member.name}</h3>
-                                <p className="text-primary font-medium">{member.role}</p>
-                                <p className="mt-2 text-muted-foreground max-w-xs mx-auto">{member.bio}</p>
                             </div>
                         </div>
                     ))}
