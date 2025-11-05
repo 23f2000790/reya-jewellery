@@ -12,7 +12,7 @@ export default function Home() {
   const heroImage = PlaceHolderImages.find(img => img.id === 'promo_banner_1');
 
   return (
-    <div className="space-y-16">
+    <div className="space-y-16 pb-16">
       {/* Hero Banner Section */}
       <section className="w-full">
         {heroImage && (
@@ -30,7 +30,7 @@ export default function Home() {
       </section>
       
       {/* A Note For You Section */}
-      <section className="bg-muted">
+      <section className="bg-secondary">
         <div className="container mx-auto px-4 py-16">
             <div className="max-w-3xl mx-auto text-center">
                 <h2 className="text-3xl font-bold font-headline mb-4">A NOTE FOR YOU...</h2>
