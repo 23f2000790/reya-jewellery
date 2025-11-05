@@ -285,25 +285,25 @@
     {
       "id": "cat_rings",
       "description": "A collection of rings.",
-      "imageUrl": "https://images.unsplash.com/photo-1651505966800-6ac847cfce3d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxqZXdlbGxlcnklMjByaW5nc3xlbnwwfHx8fDE3NjIwNzk4ODB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://res.cloudinary.com/dsqdyzxaa/image/upload/v1762339637/Gemini_Generated_Image_zex94azex94azex9_jeyoc5.png",
       "imageHint": "jewellery rings"
     },
     {
       "id": "cat_pendants",
       "description": "A collection of pendants.",
-      "imageUrl": "https://images.unsplash.com/photo-1694803121898-416958c0b385?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxqZXdlbGxlcnklMjBwZW5kYW50c3xlbnwwfHx8fDE3NjIwNzk4ODB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://res.cloudinary.com/dsqdyzxaa/image/upload/v1762339637/Gemini_Generated_Image_8yozy68yozy68yoz_ibyh2e.png",
       "imageHint": "jewellery pendants"
     },
     {
       "id": "cat_bracelets",
       "description": "A collection of bracelets.",
-      "imageUrl": "https://images.unsplash.com/photo-1692421098809-6cdfcfea289a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxqZXdlbGxlcnklMjBicmFjZWxldHN8ZW58MHx8fHwxNzYyMDc5ODgwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://res.cloudinary.com/dsqdyzxaa/image/upload/v1762339637/Gemini_Generated_Image_k1dbijk1dbijk1db_cqcyeb.png",
       "imageHint": "jewellery bracelets"
     },
     {
       "id": "cat_earrings",
       "description": "A collection of earrings.",
-      "imageUrl": "https://images.unsplash.com/photo-1751552147823-e2a844bce504?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxqZXdlbGxlcnklMjBlYXJyaW5nc3xlbnwwfHx8fDE3NjIwNzk4ODB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://res.cloudinary.com/dsqdyzxaa/image/upload/v1762339637/Gemini_Generated_Image_rl5qb1rl5qb1rl5q_ylzkgf.png",
       "imageHint": "jewellery earrings"
     },
     {
