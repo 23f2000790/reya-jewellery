@@ -39,7 +39,7 @@ export default function OurTeamPage() {
             <div className="container mx-auto px-4 py-16">
                 <div className="text-center max-w-2xl mx-auto">
                     <h1 className="text-4xl font-bold font-headline text-foreground">Meet Our Team</h1>
-                    <p className="mt-4 text-lg text-muted-foreground">
+                    <p className="mt-4 text-lg text-primary">
                         The passionate individuals behind the craft and vision of Reya Jewellery.
                     </p>
                 </div>
@@ -56,7 +56,7 @@ export default function OurTeamPage() {
                                 />
                             </div>
                             <div>
-                                <h3 className="text-xl font-bold font-headline text-primary">{member.name}</h3>
+                                <h3 className="text-xl font-bold font-headline text-foreground">{member.name}</h3>
                             </div>
                         </div>
                     ))}
