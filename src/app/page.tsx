@@ -83,10 +83,13 @@ export default function Home() {
                     data-ai-hint={categoryImage.imageHint}
                   />
                 )}
-                <div className="absolute inset-0 bg-black/30 flex items-center justify-center">
-                  <h3 className="font-headline text-2xl font-semibold text-white">
+                <div className="absolute inset-0 bg-black/30 flex flex-col items-center justify-center text-center">
+                  <h3 className="font-headline text-2xl font-semibold text-white transition-transform duration-300 group-hover:-translate-y-2">
                     {category.name}
                   </h3>
+                  <p className="text-white text-sm mt-1 opacity-0 transform translate-y-4 transition-all duration-300 group-hover:opacity-100 group-hover:translate-y-0">
+                    View More
+                  </p>
                 </div>
               </Link>
             );
