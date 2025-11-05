@@ -85,6 +85,24 @@
       "imageHint": "silver ring set"
     },
     {
+      "id": "dewdrop_main",
+      "description": "Main image for Dewdrop Silver Studs.",
+      "imageUrl": "https://res.cloudinary.com/dwuuyi0ta/image/upload/v1762320842/cover_buz6cn.png",
+      "imageHint": "silver studs"
+    },
+    {
+      "id": "dewdrop_2",
+      "description": "Second image for Dewdrop Silver Studs.",
+      "imageUrl": "https://res.cloudinary.com/dwuuyi0ta/image/upload/v1762320829/2nd_ub0nb1.jpg",
+      "imageHint": "silver studs"
+    },
+    {
+      "id": "dewdrop_3",
+      "description": "Third image for Dewdrop Silver Studs.",
+      "imageUrl": "https://res.cloudinary.com/dwuuyi0ta/image/upload/v1762320829/3rd_rckkqz.jpg",
+      "imageHint": "silver studs"
+    },
+    {
       "id": "classic_trio_main",
       "description": "Main image for Classic Trio Earrings",
       "imageUrl": "https://res.cloudinary.com/dwuuyi0ta/image/upload/v1762322036/cover_w8abvt.jpg",
@@ -281,6 +299,24 @@
       "description": "A collection of earrings.",
       "imageUrl": "https://images.unsplash.com/photo-1751552147823-e2a844bce504?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxqZXdlbGxlcnklMjBlYXJyaW5nc3xlbnwwfHx8fDE3NjIwNzk4ODB8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "jewellery earrings"
+    },
+    {
+      "id": "helios_child_2",
+      "description": "A third view of the Helios Gold Bracelet.",
+      "imageUrl": "https://res.cloudinary.com/dwuuyi0ta/image/upload/v1762338379/Gemini_Generated_Image_41ly6x41ly6x41ly_tbk4dt.png",
+      "imageHint": "gold bracelet"
+    },
+    {
+      "id": "diamond_gold_child_2",
+      "description": "A third view of the Diamond Gold Bracelet.",
+      "imageUrl": "https://res.cloudinary.com/dwuuyi0ta/image/upload/v1762338519/Gemini_Generated_Image_5brfpc5brfpc5brf_wlteih.png",
+      "imageHint": "gold bracelet"
+    },
+    {
+      "id": "gold_slim_child_2",
+      "description": "A third view of the Gold Slim Bracelet.",
+      "imageUrl": "https://res.cloudinary.com/dwuuyi0ta/image/upload/v1762338637/WhatsApp_Image_2025-11-04_at_18.59.11.jpeg_co8nb1.jpg",
+      "imageHint": "gold bracelet"
     }
   ]
 }
