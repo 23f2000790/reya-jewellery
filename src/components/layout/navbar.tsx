@@ -17,6 +17,7 @@ import {
 import { logout } from '@/app/actions/auth';
 import { Avatar, AvatarFallback } from '../ui/avatar';
 import { useRouter } from 'next/navigation';
+import Image from 'next/image';
 
 const navLinks = [
   { name: 'Home', href: '/' },
@@ -94,9 +95,15 @@ export default function Navbar() {
         <div className="flex items-center gap-6">
           <Link
             href="/"
-            className="text-lg font-bold tracking-wider font-headline"
+            className="flex items-center"
           >
-            Reya Jewellery
+            <Image 
+              src="https://res.cloudinary.com/dsqdyzxaa/image/upload/v1762351901/a-digital-art-image-of-the-name-reya-dis_k_QZuX0jQpOnnhsNe28KUw_FrT_Jks1SI-rwp6Np3vAeg__1_-removebg-preview_wqhrkk.png" 
+              alt="Reya Jewellery Logo"
+              width={120}
+              height={40}
+              className="object-contain"
+            />
           </Link>
           <nav className="hidden md:flex items-center gap-6 text-sm">
             {navLinks.map((link) => (
