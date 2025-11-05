@@ -1,6 +1,12 @@
 {
   "placeholderImages": [
     {
+      "id": "about_us_banner",
+      "description": "An elegant banner for the About Us page, featuring jewellery on a soft background.",
+      "imageUrl": "https://res.cloudinary.com/dsqdyzxaa/image/upload/v1762343541/A_landscape_banner_i_duai9f.png",
+      "imageHint": "jewellery banner"
+    },
+    {
       "id": "promo_banner_1",
       "description": "Black Friday 2025 promotion banner with jewellery.",
       "imageUrl": "https://res.cloudinary.com/dnzudjm0y/image/upload/v1762264711/photo_2025-11-04_19-25-48_t3r1zp.jpg",
@@ -175,15 +181,51 @@
       "imageHint": "gold necklace"
     },
     {
+      "id": "helios_main",
+      "description": "Main image of the Helios Gold Bracelet.",
+      "imageUrl": "https://res.cloudinary.com/dwuuyi0ta/image/upload/v1762268693/1st_braclet_otgnuu.png",
+      "imageHint": "gold bracelet"
+    },
+    {
+      "id": "helios_child_1",
+      "description": "A second view of the Helios Gold Bracelet.",
+      "imageUrl": "https://res.cloudinary.com/dwuuyi0ta/image/upload/v1762268694/WhatsApp_Image_2025-11-04_at_20.43.08_e9499839_i0m6l8.jpg",
+      "imageHint": "gold bracelet"
+    },
+    {
       "id": "helios_child_2",
       "description": "A third view of the Helios Gold Bracelet.",
       "imageUrl": "https://res.cloudinary.com/dwuuyi0ta/image/upload/v1762338379/Gemini_Generated_Image_41ly6x41ly6x41ly_tbk4dt.png",
       "imageHint": "gold bracelet"
     },
     {
+      "id": "bracelet_dm_main",
+      "description": "Main image of the Diamond Gold Bracelet.",
+      "imageUrl": "https://res.cloudinary.com/dnzudjm0y/image/upload/v1762265528/photo_2025-11-04_19-22-03_o13qqt.jpg",
+      "imageHint": "gold bracelet"
+    },
+    {
+      "id": "bracelet_dm_child",
+      "description": "A second view of the Diamond Gold Bracelet.",
+      "imageUrl": "https://res.cloudinary.com/dnzudjm0y/image/upload/v1762265528/photo_2025-11-04_19-22-04_u9dqhe.jpg",
+      "imageHint": "gold bracelet"
+    },
+    {
       "id": "diamond_gold_child_2",
       "description": "A third view of the Diamond Gold Bracelet.",
       "imageUrl": "https://res.cloudinary.com/dwuuyi0ta/image/upload/v1762338519/Gemini_Generated_Image_5brfpc5brfpc5brf_wlteih.png",
+      "imageHint": "gold bracelet"
+    },
+    {
+      "id": "bracelet_gold_slim_main",
+      "description": "Main image of the Gold Slim Bracelet.",
+      "imageUrl": "https://res.cloudinary.com/dnzudjm0y/image/upload/v1762265701/photo_2025-11-04_19-44-01_zcf8fx.jpg",
+      "imageHint": "gold bracelet"
+    },
+    {
+      "id": "bracelet_gold_slim_child",
+      "description": "A second view of the Gold Slim Bracelet.",
+      "imageUrl": "https://res.cloudinary.com/dnzudjm0y/image/upload/v1762265701/photo_2025-11-04_19-44-00_nuhg5d.jpg",
       "imageHint": "gold bracelet"
     },
     {
