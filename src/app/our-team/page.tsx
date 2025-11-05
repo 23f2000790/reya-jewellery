@@ -56,7 +56,7 @@ export default function OurTeamPage() {
                                 />
                             </div>
                             <div>
-                                <h3 className="text-xl font-bold font-headline text-foreground">{member.name}</h3>
+                                <h3 className="text-xl font-bold font-headline text-primary">{member.name}</h3>
                             </div>
                         </div>
                     ))}
