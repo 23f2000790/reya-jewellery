@@ -27,15 +27,12 @@ export default function Home() {
             Your browser does not support the video tag.
           </video>
           <div className="absolute inset-0 bg-black/40 flex flex-col items-center justify-center text-center text-white p-4">
-            <h2 className="text-4xl md:text-6xl font-headline italic mb-4">
+            <h2 className="text-3xl md:text-5xl font-headline italic mb-4">
               Timeless! Just Like you..
             </h2>
             <Button asChild size="lg">
               <Link href="/products">Shop Now</Link>
             </Button>
-            <p className="absolute bottom-4 right-4 text-sm font-headline tracking-wider">
-              Reya Jewellery
-            </p>
           </div>
         </div>
       </section>
