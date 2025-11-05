@@ -85,6 +85,24 @@
       "imageHint": "silver ring set"
     },
     {
+      "id": "dewdrop_main",
+      "description": "Main image for Dewdrop Silver Studs",
+      "imageUrl": "https://res.cloudinary.com/dwuuyi0ta/image/upload/v1762320842/cover_buz6cn.png",
+      "imageHint": "silver studs"
+    },
+    {
+      "id": "dewdrop_2",
+      "description": "Second image for Dewdrop Silver Studs",
+      "imageUrl": "https://res.cloudinary.com/dwuuyi0ta/image/upload/v1762320829/2nd_ub0nb1.jpg",
+      "imageHint": "silver studs"
+    },
+    {
+      "id": "dewdrop_3",
+      "description": "Third image for Dewdrop Silver Studs",
+      "imageUrl": "https://res.cloudinary.com/dwuuyi0ta/image/upload/v1762320829/3rd_rckkqz.jpg",
+      "imageHint": "silver studs"
+    },
+    {
       "id": "ring3",
       "description": "An elegant ring with a small stone.",
       "imageUrl": "https://images.unsplash.com/photo-1529519195486-16945f0fb37f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxkaWFtb25kJTIwcmluZ3xlbnwwfHx8fDE3NjIwMTgzNjh8MA&ixlib-rb-4.1.0&q=80&w=1080",
@@ -191,12 +209,6 @@
       "description": "A pair of small gold hoop earrings.",
       "imageUrl": "https://images.unsplash.com/photo-1608779130178-9c2632a1837f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxnb2xkJTIwaG9vcHN8ZW58MHx8fHwxNzYyMDI0MDE2fDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "gold hoops"
-    },
-    {
-      "id": "earring2",
-      "description": "A pair of silver stud earrings.",
-      "imageUrl": "https://images.unsplash.com/photo-1461359618866-5a5bff23c9bd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzaWx2ZXIlMjBzdHVkc3xlbnwwfHx8fDE3NjIwNzk4ODB8MA&ixlib-rb-4.1.0&q=80&w=1080",
-      "imageHint": "silver studs"
     },
     {
       "id": "earring3",
