@@ -187,12 +187,6 @@
       "imageHint": "gold necklace"
     },
     {
-      "id": "pendant2",
-      "description": "A silver necklace with a bar pendant.",
-      "imageUrl": "https://images.unsplash.com/photo-1636103952204-0b738c225264?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzaWx2ZXIlMjBuZWNrbGFjZXxlbnwwfHx8fDE3NjE5ODE3NjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "silver necklace"
-    },
-    {
       "id": "pendant3",
       "description": "A minimalist pearl pendant necklace.",
       "imageUrl": "https://images.unsplash.com/photo-1604303307920-e8823eb14fa9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwZWFybCUyMG5lY2tsYWNlfGVufDB8fHx8MTc2MjA3NDgwNnww&ixlib=rb-4.1.0&q=80&w=1080",
@@ -329,6 +323,24 @@
       "description": "A third view of the Gold Slim Bracelet.",
       "imageUrl": "https://res.cloudinary.com/dwuuyi0ta/image/upload/v1762338637/WhatsApp_Image_2025-11-04_at_18.59.11.jpeg_co8nb1.jpg",
       "imageHint": "gold bracelet"
+    },
+    {
+      "id": "boundless_heart_main",
+      "description": "Main image for The Boundless Heart necklace.",
+      "imageUrl": "https://res.cloudinary.com/dsqdyzxaa/image/upload/v1762339056/WhatsApp_Image_2025-11-05_at_15.52.07_6a6f1e80_fq7rau.jpg",
+      "imageHint": "gold heart necklace"
+    },
+    {
+      "id": "boundless_heart_2",
+      "description": "Second image for The Boundless Heart necklace.",
+      "imageUrl": "https://res.cloudinary.com/dsqdyzxaa/image/upload/v1762339056/WhatsApp_Image_2025-11-05_at_15.52.07_025a1d51_euwum3.jpg",
+      "imageHint": "gold heart necklace"
+    },
+    {
+      "id": "boundless_heart_3",
+      "description": "Third image for The Boundless Heart necklace.",
+      "imageUrl": "https://res.cloudinary.com/dsqdyzxaa/image/upload/v1762339056/WhatsApp_Image_2025-11-05_at_15.52.07_9b8c41be_izv7wa.jpg",
+      "imageHint": "gold heart necklace"
     }
   ]
 }
