@@ -61,9 +61,9 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Model Promo Section */}
+      {/* The Moment Section */}
       {modelImage && (
-        <section>
+        <section className="bg-secondary">
           <div className="container mx-auto px-4 py-16">
             <div className="grid md:grid-cols-2 gap-8 md:gap-12 items-center">
                 <div className="relative aspect-[4/5] w-full max-w-sm mx-auto rounded-lg overflow-hidden">
@@ -95,7 +95,7 @@ export default function Home() {
       )}
 
       {/* Shop by Category Section */}
-      <section className="bg-secondary py-16">
+      <section className="py-16">
         <div className="container mx-auto px-4">
           <h2 className="font-headline text-3xl font-bold text-center mb-8">
             Shop By Category
