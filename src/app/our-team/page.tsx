@@ -13,12 +13,12 @@ const teamMembers = [
     },
     {
         name: 'Lucky Sawal',
-        imageUrl: 'https://res.cloudinary.com/dwuuyi0ta/image/upload/v1762352159/IMG-20251105-WA0055_hrydev.jpg',
+        imageUrl: 'https://res.cloudinary.com/dwuuyi0ta/image/upload/v1762353246/IMG-20251105-WA0055_f88xld.jpg',
         imageHint: 'professional headshot'
     },
     {
         name: 'Vishesh Agarwal',
-        imageUrl: 'https://res.cloudinary.com/dwuuyi0ta/image/upload/v1762346945/WhatsApp_Image_2025-11-05_at_16.46.17_3d787afa_ekcrix.jpg',
+        imageUrl: 'https://res.cloudinary.com/dwuuyi0ta/image/upload/v1762353314/WhatsApp_Image_2025-11-05_at_20.03.13_f495a838_sxnwqc.jpg',
         imageHint: 'professional headshot'
     },
     {
