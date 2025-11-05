@@ -30,15 +30,17 @@ export default function Home() {
       </section>
       
       {/* A Note For You Section */}
-      <section className="container mx-auto px-4 py-16">
-          <div className="max-w-3xl mx-auto text-center">
-              <h2 className="text-3xl font-bold font-headline mb-4">A NOTE FOR YOU...</h2>
-              <div className="prose prose-lg dark:prose-invert mx-auto text-muted-foreground space-y-6">
-                  <p>Welcome to Reya, where we celebrate the quiet beauty of minimal jewellery—pieces that don’t shout for attention, but gently become a part of you. Each creation is thoughtfully designed and crafted with care, reflecting simplicity, elegance, and the essence of your unique style.</p>
-                  <p>Whether you’re searching for an everyday essential, a meaningful gift, or a delicate piece to elevate your personal story, we are here to bring your vision to life. With timeless designs and non-tarnish craftsmanship, our jewellery is meant to be lived in, loved in, and remembered in.</p>
-                  <p className="font-serif italic text-xl mt-8 text-foreground">-REYA JEWELLERS</p>
-              </div>
-          </div>
+      <section className="bg-muted">
+        <div className="container mx-auto px-4 py-16">
+            <div className="max-w-3xl mx-auto text-center">
+                <h2 className="text-3xl font-bold font-headline mb-4">A NOTE FOR YOU...</h2>
+                <div className="prose prose-lg dark:prose-invert mx-auto text-muted-foreground space-y-6">
+                    <p>Welcome to Reya, where we celebrate the quiet beauty of minimal jewellery—pieces that don’t shout for attention, but gently become a part of you. Each creation is thoughtfully designed and crafted with care, reflecting simplicity, elegance, and the essence of your unique style.</p>
+                    <p>Whether you’re searching for an everyday essential, a meaningful gift, or a delicate piece to elevate your personal story, we are here to bring your vision to life. With timeless designs and non-tarnish craftsmanship, our jewellery is meant to be lived in, loved in, and remembered in.</p>
+                    <p className="font-serif italic text-xl mt-8 text-foreground">-REYA JEWELLERS</p>
+                </div>
+            </div>
+        </div>
       </section>
 
       {/* Featured Products Section */}
