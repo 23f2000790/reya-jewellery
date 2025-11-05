@@ -104,7 +104,7 @@ export default function Home() {
 
       {/* Model Promo Section */}
       {modelImage && (
-        <section className="bg-secondary">
+        <section>
           <div className="container mx-auto px-4 py-16">
             <div className="grid md:grid-cols-2 gap-8 md:gap-12 items-center">
                 <div className="relative aspect-[4/5] w-full max-w-sm mx-auto rounded-lg overflow-hidden">
