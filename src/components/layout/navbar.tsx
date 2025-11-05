@@ -25,6 +25,7 @@ const navLinks = [
   { name: 'Necklaces', href: '/necklaces' },
   { name: 'Bracelets', href: '/bracelets' },
   { name: 'Earrings', href: '/earrings' },
+  { name: 'Our Team', href: '/our-team' },
   { name: 'Customer Support', href: '/customer-support' },
 ];
 
