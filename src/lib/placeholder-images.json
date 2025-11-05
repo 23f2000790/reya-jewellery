@@ -157,18 +157,6 @@
       "imageHint": "silver hoops"
     },
     {
-      "id": "ring3",
-      "description": "An elegant ring with a small stone.",
-      "imageUrl": "https://images.unsplash.com/photo-1529519195486-16945f0fb37f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxkaWFtb25kJTIwcmluZ3xlbnwwfHx8fDE3NjIwMTgzNjh8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "diamond ring"
-    },
-    {
-      "id": "ring4",
-      "description": "A textured gold band.",
-      "imageUrl": "https://images.unsplash.com/photo-1567523977592-7959bc5df51e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxnb2xkJTIwYmFuZHxlbnwwfHx8fDE3NjIwMjQwMTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "gold band"
-    },
-    {
       "id": "stella_necklace_main",
       "description": "Main image for The Stella Necklace",
       "imageUrl": "https://res.cloudinary.com/dsqdyzxaa/image/upload/v1762338447/WhatsApp_Image_2025-11-05_at_15.52.06_1f6245e8_iph9n3.jpg",
@@ -185,126 +173,6 @@
       "description": "Third image for The Stella Necklace",
       "imageUrl": "https://res.cloudinary.com/dsqdyzxaa/image/upload/v1762338448/WhatsApp_Image_2025-11-05_at_15.52.07_c6783c0b_donov3.jpg",
       "imageHint": "gold necklace"
-    },
-    {
-      "id": "pendant3",
-      "description": "A minimalist pearl pendant necklace.",
-      "imageUrl": "https://images.unsplash.com/photo-1604303307920-e8823eb14fa9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwZWFybCUyMG5lY2tsYWNlfGVufDB8fHx8MTc2MjA3NDgwNnww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "pearl necklace"
-    },
-    {
-      "id": "pendant4",
-      "description": "A layered gold necklace set.",
-      "imageUrl": "https://images.unsplash.com/photo-1731406322316-e4aadc43a734?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxsYXllcmVkJTIwbmVja2xhY2V8ZW58MHx8fHwxNzYyMDc5ODgwfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "layered necklace"
-    },
-    {
-      "id": "bracelet1",
-      "description": "A thin gold chain bracelet.",
-      "imageUrl": "https://images.unsplash.com/photo-1602173574767-37ac01994b2a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxnb2xkJTIwYnJhY2VsZXR8ZW58MHx8fHwxNzYyMDYyMDUxfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "gold bracelet"
-    },
-    {
-      "id": "bracelet2",
-      "description": "A silver cuff bracelet.",
-      "imageUrl": "https://images.unsplash.com/photo-1554901356-50cb9d8ea757?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzaWx2ZXIlMjBjdWZmfGVufDB8fHx8MTc2MjA3OTg4MHww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "silver cuff"
-    },
-    {
-      "id": "bracelet3",
-      "description": "A beaded bracelet with a gold charm.",
-      "imageUrl": "https://images.unsplash.com/photo-1699532921303-6c51bc2b547d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxiZWFkZWQlMjBicmFjZWxldHxlbnwwfHx8fDE3NjE5OTE3MjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "beaded bracelet"
-    },
-    {
-      "id": "bracelet4",
-      "description": "A simple silver chain bracelet.",
-      "imageUrl": "https://images.unsplash.com/photo-1744472457504-f99a96ecbd3e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxqZXdlbGxlcnklMjBicmFjZWxldHN8ZW58MHx8fHwxNzYyMDc5ODgwfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "chain bracelet"
-    },
-    {
-      "id": "bracelet5",
-      "description": "A gold chain bracelet in a gift box.",
-      "imageUrl": "https://res.cloudinary.com/dnzudjm0y/image/upload/v1762265947/photo_2025-11-04_19-48-08_t7ypzn.jpg",
-      "imageHint": "gold bracelet"
-    },
-    {
-      "id": "bracelet_dm_main",
-      "description": "Main image for diamond gold bracelet.",
-      "imageUrl": "https://res.cloudinary.com/dnzudjm0y/image/upload/v1762265528/photo_2025-11-04_19-22-03_o13qqt.jpg",
-      "imageHint": "gold bracelet"
-    },
-    {
-      "id": "bracelet_dm_child",
-      "description": "Sub image for diamond gold bracelet.",
-      "imageUrl": "https://res.cloudinary.com/dnzudjm0y/image/upload/v1762266738/photo_2025-11-04_19-22-03_2_pp3rnp.jpg",
-      "imageHint": "gold bracelet"
-    },
-    {
-      "id": "bracelet_gold_slim_main",
-      "description": "Main image for Gold Slim Bracelet.",
-      "imageUrl": "https://res.cloudinary.com/dnzudjm0y/image/upload/v1762265701/photo_2025-11-04_19-44-01_zcf8fx.jpg",
-      "imageHint": "gold bracelet"
-    },
-    {
-      "id": "bracelet_gold_slim_child",
-      "description": "Sub image for Gold Slim Bracelet.",
-      "imageUrl": "https://res.cloudinary.com/dnzudjm0y/image/upload/v1762267478/photo_2025-11-04_20-14-18_gkbuek.jpg",
-      "imageHint": "gold bracelet"
-    },
-    {
-      "id": "helios_main",
-      "description": "Main image for Helios Gold Bracelet.",
-      "imageUrl": "https://res.cloudinary.com/dwuuyi0ta/image/upload/v1762268693/1st_braclet_otgnuu.png",
-      "imageHint": "gold bracelet"
-    },
-    {
-      "id": "helios_child_1",
-      "description": "Sub image 1 for Helios Gold Bracelet.",
-      "imageUrl": "https://res.cloudinary.com/dwuuyi0ta/image/upload/v1762268694/Gemini_Generated_Image_mf8uv7mf8uv7mf8u_1_xlulvw.png",
-      "imageHint": "gold bracelet"
-    },
-    {
-      "id": "earring1",
-      "description": "A pair of small gold hoop earrings.",
-      "imageUrl": "https://images.unsplash.com/photo-1608779130178-9c2632a1837f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxnb2xkJTIwaG9vcHN8ZW58MHx8fHwxNzYyMDI0MDE2fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "gold hoops"
-    },
-    {
-      "id": "earring3",
-      "description": "A pair of dangly pearl earrings.",
-      "imageUrl": "https://images.unsplash.com/photo-1704957205144-299bbf127891?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwZWFybCUyMGVhcnJpbmdzfGVufDB8fHx8MTc2MTk4Mjk0OXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "pearl earrings"
-    },
-    {
-      "id": "earring4",
-      "description": "A pair of minimalist ear climbers.",
-      "imageUrl": "https://images.unsplash.com/photo-1580456491029-65236c5cd190?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxlYXIlMjBjbGltYmVyc3xlbnwwfHx8fDE3NjIwNzk4ODB8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "ear climbers"
-    },
-    {
-      "id": "cat_rings",
-      "description": "A collection of rings.",
-      "imageUrl": "https://res.cloudinary.com/dsqdyzxaa/image/upload/v1762339637/Gemini_Generated_Image_zex94azex94azex9_jeyoc5.png",
-      "imageHint": "jewellery rings"
-    },
-    {
-      "id": "cat_pendants",
-      "description": "A collection of pendants.",
-      "imageUrl": "https://res.cloudinary.com/dsqdyzxaa/image/upload/v1762339637/Gemini_Generated_Image_8yozy68yozy68yoz_ibyh2e.png",
-      "imageHint": "jewellery pendants"
-    },
-    {
-      "id": "cat_bracelets",
-      "description": "A collection of bracelets.",
-      "imageUrl": "https://res.cloudinary.com/dsqdyzxaa/image/upload/v1762339637/Gemini_Generated_Image_k1dbijk1dbijk1db_cqcyeb.png",
-      "imageHint": "jewellery bracelets"
-    },
-    {
-      "id": "cat_earrings",
-      "description": "A collection of earrings.",
-      "imageUrl": "https://res.cloudinary.com/dsqdyzxaa/image/upload/v1762339637/Gemini_Generated_Image_rl5qb1rl5qb1rl5q_ylzkgf.png",
-      "imageHint": "jewellery earrings"
     },
     {
       "id": "helios_child_2",
@@ -341,6 +209,36 @@
       "description": "Third image for The Boundless Heart necklace.",
       "imageUrl": "https://res.cloudinary.com/dsqdyzxaa/image/upload/v1762339056/WhatsApp_Image_2025-11-05_at_15.52.07_9b8c41be_izv7wa.jpg",
       "imageHint": "gold heart necklace"
+    },
+    {
+      "id": "cat_rings",
+      "description": "A collection of rings.",
+      "imageUrl": "https://res.cloudinary.com/dsqdyzxaa/image/upload/v1762339637/Gemini_Generated_Image_zex94azex94azex9_jeyoc5.png",
+      "imageHint": "jewellery rings"
+    },
+    {
+      "id": "cat_pendants",
+      "description": "A collection of pendants.",
+      "imageUrl": "https://res.cloudinary.com/dsqdyzxaa/image/upload/v1762339637/Gemini_Generated_Image_8yozy68yozy68yoz_ibyh2e.png",
+      "imageHint": "jewellery pendants"
+    },
+    {
+      "id": "cat_bracelets",
+      "description": "A collection of bracelets.",
+      "imageUrl": "https://res.cloudinary.com/dsqdyzxaa/image/upload/v1762339637/Gemini_Generated_Image_k1dbijk1dbijk1db_cqcyeb.png",
+      "imageHint": "jewellery bracelets"
+    },
+    {
+      "id": "cat_earrings",
+      "description": "A collection of earrings.",
+      "imageUrl": "https://res.cloudinary.com/dsqdyzxaa/image/upload/v1762339637/Gemini_Generated_Image_rl5qb1rl5qb1rl5q_ylzkgf.png",
+      "imageHint": "jewellery earrings"
+    },
+    {
+      "id": "model_promo",
+      "description": "Model wearing Reya Jewellery",
+      "imageUrl": "https://res.cloudinary.com/dwuuyi0ta/image/upload/v1762342035/Reya_model_gzaenz.jpg",
+      "imageHint": "jewellery model"
     }
   ]
 }

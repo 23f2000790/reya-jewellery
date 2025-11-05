@@ -10,6 +10,7 @@ export default function Home() {
   const categories = getCategories();
 
   const heroImage = PlaceHolderImages.find(img => img.id === 'promo_banner_1');
+  const modelImage = PlaceHolderImages.find(img => img.id === 'model_promo');
 
   return (
     <div className="space-y-16 pb-16">
@@ -98,6 +99,24 @@ export default function Home() {
           })}
         </div>
       </section>
+
+      {/* Model Promo Section */}
+      {modelImage && (
+        <section className="w-full">
+            <div className="relative w-full aspect-[4/5] md:aspect-[3/2] lg:aspect-[2/1]">
+                <Image
+                    src={modelImage.imageUrl}
+                    alt={modelImage.description}
+                    fill
+                    className="object-cover object-top"
+                    data-ai-hint={modelImage.imageHint}
+                />
+            </div>
+        </section>
+      )}
+
     </div>
   );
 }
+
+    
