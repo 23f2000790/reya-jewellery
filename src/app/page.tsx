@@ -102,7 +102,7 @@ export default function Home() {
 
       {/* Model Promo Section */}
       {modelImage && (
-        <section className="w-full">
+        <section className="w-full bg-secondary py-8">
             <div className="relative w-full aspect-[4/5] md:aspect-auto md:h-[90vh]">
                 <Image
                     src={modelImage.imageUrl}
