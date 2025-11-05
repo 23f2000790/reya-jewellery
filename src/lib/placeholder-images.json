@@ -169,10 +169,22 @@
       "imageHint": "gold band"
     },
     {
-      "id": "pendant1",
-      "description": "A delicate gold chain with a circular pendant.",
-      "imageUrl": "https://images.unsplash.com/photo-1610918122969-b6cbbc2bdc08?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxnb2xkJTIwcGVuZGFudHxlbnwwfHx8fDE3NjE5Nzk1NTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "gold pendant"
+      "id": "stella_necklace_main",
+      "description": "Main image for The Stella Necklace",
+      "imageUrl": "https://res.cloudinary.com/dsqdyzxaa/image/upload/v1762338447/WhatsApp_Image_2025-11-05_at_15.52.06_1f6245e8_iph9n3.jpg",
+      "imageHint": "gold necklace"
+    },
+    {
+      "id": "stella_necklace_2",
+      "description": "Second image for The Stella Necklace",
+      "imageUrl": "https://res.cloudinary.com/dsqdyzxaa/image/upload/v1762338448/WhatsApp_Image_2025-11-05_at_15.52.06_e2ef660b_gizxnn.jpg",
+      "imageHint": "gold necklace"
+    },
+    {
+      "id": "stella_necklace_3",
+      "description": "Third image for The Stella Necklace",
+      "imageUrl": "https://res.cloudinary.com/dsqdyzxaa/image/upload/v1762338448/WhatsApp_Image_2025-11-05_at_15.52.07_c6783c0b_donov3.jpg",
+      "imageHint": "gold necklace"
     },
     {
       "id": "pendant2",
