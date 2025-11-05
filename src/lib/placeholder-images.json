@@ -121,6 +121,24 @@
       "imageHint": "gold hoops"
     },
     {
+      "id": "silver_dangler_main",
+      "description": "Main image for Silver Dangler Hoop Earrings.",
+      "imageUrl": "https://res.cloudinary.com/dwuuyi0ta/image/upload/v1762323114/cover_3_j5v9u3.jpg",
+      "imageHint": "silver hoops"
+    },
+    {
+      "id": "silver_dangler_2",
+      "description": "Second image for Silver Dangler Hoop Earrings.",
+      "imageUrl": "https://res.cloudinary.com/dwuuyi0ta/image/upload/v1762323113/2nd_3_hnkbwd.jpg",
+      "imageHint": "silver hoops"
+    },
+    {
+      "id": "silver_dangler_3",
+      "description": "Third image for Silver Dangler Hoop Earrings.",
+      "imageUrl": "https://res.cloudinary.com/dwuuyi0ta/image/upload/v1762323113/3rd_3_iyyqpi.jpg",
+      "imageHint": "silver hoops"
+    },
+    {
       "id": "ring3",
       "description": "An elegant ring with a small stone.",
       "imageUrl": "https://images.unsplash.com/photo-1529519195486-16945f0fb37f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxkaWFtb25kJTIwcmluZ3xlbnwwfHx8fDE3NjIwMTgzNjh8MA&ixlib=rb-4.1.0&q=80&w=1080",
@@ -249,19 +267,19 @@
     {
       "id": "cat_pendants",
       "description": "A collection of pendants.",
-      "imageUrl": "https://images.unsplash.com/photo-1694803121898-416958c0b385?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxqZXdlbGxlcnklMjBwZW5kYW50c3xlbnwwfHx8fDE3NjIwNzk4ODB8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1694803121898-416958c0b385?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxqZXdlbGxlcnklMjBwZW5kYW50c3xlbnwwfHx8fDE3NjIwNzk4ODB8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "jewellery pendants"
     },
     {
       "id": "cat_bracelets",
       "description": "A collection of bracelets.",
-      "imageUrl": "https://images.unsplash.com/photo-1692421098809-6cdfcfea289a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxqZXdlbGxlcnklMjBicmFjZWxldHN8ZW58MHx8fHwxNzYyMDc5ODgwfDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1692421098809-6cdfcfea289a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxqZXdlbGxlcnklMjBicmFjZWxldHN8ZW58MHx8fHwxNzYyMDc5ODgwfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "jewellery bracelets"
     },
     {
       "id": "cat_earrings",
       "description": "A collection of earrings.",
-      "imageUrl": "https://images.unsplash.com/photo-1751552147823-e2a844bce504?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxqZXdlbGxlcnklMjBlYXJyaW5nc3xlbnwwfHx8fDE3NjIwNzk4ODB8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1751552147823-e2a844bce504?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxqZXdlbGxlcnklMjBlYXJyaW5nc3xlbnwwfHx8fDE3NjIwNzk4ODB8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "jewellery earrings"
     }
   ]
