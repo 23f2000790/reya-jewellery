@@ -103,12 +103,12 @@ export default function Home() {
       {/* Model Promo Section */}
       {modelImage && (
         <section className="w-full">
-            <div className="relative w-full aspect-[4/5] md:aspect-[3/2] lg:aspect-[2/1]">
+            <div className="relative w-full aspect-[4/5] md:aspect-auto md:h-[90vh]">
                 <Image
                     src={modelImage.imageUrl}
                     alt={modelImage.description}
                     fill
-                    className="object-cover object-top"
+                    className="object-contain object-center"
                     data-ai-hint={modelImage.imageHint}
                 />
             </div>
