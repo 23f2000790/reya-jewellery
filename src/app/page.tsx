@@ -51,6 +51,23 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Featured Products Section */}
+      <section className="container mx-auto px-4">
+        <h2 className="font-headline text-3xl font-bold text-center mb-8">
+          Featured Products
+        </h2>
+        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 md:gap-8">
+          {featuredProducts.map((product) => (
+            <ProductCard key={product.id} product={product} />
+          ))}
+        </div>
+        <div className="text-center mt-8">
+          <Button asChild variant="outline">
+            <Link href="/products">View All Products</Link>
+          </Button>
+        </div>
+      </section>
+
       {/* The Moment Section */}
         <section className="bg-accent">
           <div className="container mx-auto px-4 py-16">
@@ -122,23 +139,6 @@ export default function Home() {
               );
             })}
           </div>
-        </div>
-      </section>
-      
-      {/* Featured Products Section */}
-      <section className="container mx-auto px-4">
-        <h2 className="font-headline text-3xl font-bold text-center mb-8">
-          Featured Products
-        </h2>
-        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 md:gap-8">
-          {featuredProducts.map((product) => (
-            <ProductCard key={product.id} product={product} />
-          ))}
-        </div>
-        <div className="text-center mt-8">
-          <Button asChild variant="outline">
-            <Link href="/products">View All Products</Link>
-          </Button>
         </div>
       </section>
 
