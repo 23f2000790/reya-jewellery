@@ -9,7 +9,6 @@ export default function Home() {
   const featuredProducts = getFeaturedProducts(8);
   const categories = getCategories();
 
-  const heroImage = PlaceHolderImages.find(img => img.id === 'promo_banner_1');
   const modelImage = PlaceHolderImages.find(img => img.id === 'model_promo');
 
   return (
@@ -27,6 +26,17 @@ export default function Home() {
           >
             Your browser does not support the video tag.
           </video>
+          <div className="absolute inset-0 bg-black/40 flex flex-col items-center justify-center text-center text-white p-4">
+            <h2 className="text-4xl md:text-6xl font-headline italic mb-4">
+              Timeless! Just Like you..
+            </h2>
+            <Button asChild size="lg">
+              <Link href="/products">Shop Now</Link>
+            </Button>
+            <p className="absolute bottom-4 right-4 text-sm font-headline tracking-wider">
+              Reya Jewellery
+            </p>
+          </div>
         </div>
       </section>
       
