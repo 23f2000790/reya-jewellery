@@ -55,7 +55,7 @@ export default function OurTeamPage() {
                         The passionate individuals behind the craft and vision of Reya Jewellery.
                     </p>
                 </div>
-                <div className="mt-16 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
+                <div className="mt-16 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12 place-items-center">
                     {teamMembers.map((member) => (
                         <div key={member.name} className="text-center space-y-4">
                             <div className="relative aspect-square w-64 h-64 mx-auto rounded-full overflow-hidden">
