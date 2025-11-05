@@ -25,7 +25,7 @@ export default function CategoryPage({ params }: { params: { category: string } 
       <h1 className="text-3xl font-bold font-headline mb-8 text-center">
         {categoryName}
       </h1>
-      <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 md:gap-8 justify-items-center">
+      <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 md:gap-8 justify-center">
         {products.map((product) => (
           <ProductCard key={product.id} product={product} />
         ))}
