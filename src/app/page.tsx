@@ -62,41 +62,43 @@ export default function Home() {
       </section>
 
       {/* Shop by Category Section */}
-      <section className="container mx-auto px-4">
-        <h2 className="font-headline text-3xl font-bold text-center mb-8">
-          Shop By Category
-        </h2>
-        <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6">
-          {categories.map((category) => {
-            const categoryImage = PlaceHolderImages.find(
-              (img) => img.id === category.imageId
-            );
-            return (
-              <Link
-                href={`/${category.name.toLowerCase()}`}
-                key={category.id}
-                className="group relative aspect-square overflow-hidden rounded-lg"
-              >
-                {categoryImage && (
-                  <Image
-                    src={categoryImage.imageUrl}
-                    alt={category.name}
-                    fill
-                    className="object-cover transition-transform duration-300 group-hover:scale-105"
-                    data-ai-hint={categoryImage.imageHint}
-                  />
-                )}
-                <div className="absolute inset-0 bg-black/30 flex flex-col items-center justify-center text-center">
-                  <h3 className="font-headline text-2xl font-semibold text-white transition-transform duration-300 group-hover:-translate-y-2">
-                    {category.name}
-                  </h3>
-                  <p className="text-white text-sm mt-1 opacity-0 transform translate-y-4 transition-all duration-300 group-hover:opacity-100 group-hover:translate-y-0">
-                    View More
-                  </p>
-                </div>
-              </Link>
-            );
-          })}
+      <section className="bg-secondary py-16">
+        <div className="container mx-auto px-4">
+          <h2 className="font-headline text-3xl font-bold text-center mb-8">
+            Shop By Category
+          </h2>
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6">
+            {categories.map((category) => {
+              const categoryImage = PlaceHolderImages.find(
+                (img) => img.id === category.imageId
+              );
+              return (
+                <Link
+                  href={`/${category.name.toLowerCase()}`}
+                  key={category.id}
+                  className="group relative aspect-square overflow-hidden rounded-lg"
+                >
+                  {categoryImage && (
+                    <Image
+                      src={categoryImage.imageUrl}
+                      alt={category.name}
+                      fill
+                      className="object-cover transition-transform duration-300 group-hover:scale-105"
+                      data-ai-hint={categoryImage.imageHint}
+                    />
+                  )}
+                  <div className="absolute inset-0 bg-black/30 flex flex-col items-center justify-center text-center">
+                    <h3 className="font-headline text-2xl font-semibold text-white transition-transform duration-300 group-hover:-translate-y-2">
+                      {category.name}
+                    </h3>
+                    <p className="text-white text-sm mt-1 opacity-0 transform translate-y-4 transition-all duration-300 group-hover:opacity-100 group-hover:translate-y-0">
+                      View More
+                    </p>
+                  </div>
+                </Link>
+              );
+            })}
+          </div>
         </div>
       </section>
 
@@ -104,7 +106,7 @@ export default function Home() {
       {modelImage && (
         <section className="container mx-auto px-4 py-16">
           <div className="grid md:grid-cols-2 gap-8 md:gap-12 items-center">
-              <div className="relative aspect-[4/5] w-full rounded-lg overflow-hidden">
+              <div className="relative aspect-[4/5] w-full max-w-sm mx-auto rounded-lg overflow-hidden">
                   <Image
                       src={modelImage.imageUrl}
                       alt={modelImage.description}
