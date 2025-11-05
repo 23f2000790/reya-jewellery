@@ -239,6 +239,24 @@
       "description": "Model wearing Reya Jewellery",
       "imageUrl": "https://res.cloudinary.com/dwuuyi0ta/image/upload/v1762342514/Gemini_Generated_Image_tjzk9jtjzk9jtjzk_ezbcb6.png",
       "imageHint": "jewellery model"
+    },
+    {
+      "id": "clarity_stack_main",
+      "description": "Main image for The Clarity Stack necklace.",
+      "imageUrl": "https://res.cloudinary.com/dsqdyzxaa/image/upload/v1762339056/WhatsApp_Image_2025-11-05_at_15.52.07_6a6f1e80_fq7rau.jpg",
+      "imageHint": "layered necklace"
+    },
+    {
+      "id": "clarity_stack_2",
+      "description": "Second image for The Clarity Stack necklace.",
+      "imageUrl": "https://res.cloudinary.com/dsqdyzxaa/image/upload/v1762339056/WhatsApp_Image_2025-11-05_at_15.52.07_025a1d51_euwum3.jpg",
+      "imageHint": "layered necklace"
+    },
+    {
+      "id": "clarity_stack_3",
+      "description": "Third image for The Clarity Stack necklace.",
+      "imageUrl": "https://res.cloudinary.com/dsqdyzxaa/image/upload/v1762339056/WhatsApp_Image_2025-11-05_at_15.52.07_9b8c41be_izv7wa.jpg",
+      "imageHint": "layered necklace"
     }
   ]
 }
